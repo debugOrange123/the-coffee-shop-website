@@ -1,38 +1,137 @@
-.App {
+.App li{
+   list-style: none;
+}
+
+.navbar {
+  width: 100%;
+  height: 70px;
+  background: rgba(0, 0, 0, 0.6); 
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 40px;
+  position: fixed; 
+  top: 0;
+  
+  z-index: 1000;
+}
+
+.nav-logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #846329; 
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-logo a {
+  color: rgb(143, 73, 73);
+  text-decoration: none;
+}
+
+
+.nav-links li a {
+  text-decoration: none;
+  font-size: 1.1rem;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s ease;
+  padding-bottom: 5px;
+}
+
+.nav-links li a:hover {
+  color: #f5d6a1; 
+  border-bottom: 2px solid #f5d6a1;
+}
+
+  
+
+
+.main-wrapper {
+    display: flex;
+    /* gap: 14px; */
+    flex-wrap: wrap;
+    row-gap: 20px;
+    justify-content: flex-start;
+}
+.inner-card {
+width: 29%;
+    padding: 31px 10px;
+    flex: 0 0 29%;
+    margin: 0 15px;
+  box-shadow: 4px 4px 13px -1px #a78a72;
+    border-radius: 23px;
+}
+.img-wrapper{
+  width: 100%;
+    max-width: 170px;
+
+  margin: auto;
+}
+.img-wrapper img{
+width: 100%;
+object-fit: cover;
+height: 100%;
+background-color: wheat;
+border-radius: 8px;
+}
+.inner-card p{
+
+  font-size: 22px;
+    text-align: center;
+    font-weight: 400;
+}
+.inner-card{
   text-align: center;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.inner-card button{
+  padding: 15px 20px;
+  cursor: pointer;
+    border: 1px solid #a78a72;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 237px;
+    background-color: #a78a72;
+    color: white;
+    font-weight: 700;
+    font-size: 17px;
+    
+}
+.inner-card button:hover{
+  background-color: transparent;
+  color: #a78a72;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+div.bg-section{
+  background-image: url(/src/assets/delicious-coffee-cup-table.jpg);
+  width: 100%;
+  height: 900px;
+  background-size: cover;
+  object-fit: contain;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  padding-top: 70px;
+ overflow-y: hidden;
+
+ 
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.hero-text {
+  white-space: pre-wrap;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.4;
+  text-shadow: 0px 3px 10px rgba(0,0,0,0.6);
+  padding: 0 20px;
 }
 
-.App-link {
-  color: #61dafb;
-}
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
